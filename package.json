@@ -1,0 +1,16 @@
+{
+  "name": "@pefalne/mcp-pncp-licitacoes",
+  "version": "1.0.0",
+  "description": "Servidor MCP para agentes de IA consultarem licitações públicas no PNCP (Portal Nacional de Contratações Públicas). Sem dependências.",
+  "type": "module",
+  "bin": { "mcp-pncp-licitacoes": "src/index.js" },
+  "main": "src/servidor.js",
+  "files": ["src"],
+  "scripts": { "test": "node --test", "start": "node src/index.js" },
+  "keywords": ["mcp", "model-context-protocol", "pncp", "licitacoes", "compras-publicas", "governo", "brasil", "claude", "agentes-ia"],
+  "author": "pefalne",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/pefalne/mcp-pncp-licitacoes.git" },
+  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "engines": { "node": ">=18" }
+}
