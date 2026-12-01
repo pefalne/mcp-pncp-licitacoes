@@ -54,6 +54,13 @@ No arquivo de configuração de servidores MCP do aplicativo:
 }
 ```
 
+### Docker
+
+```
+docker build -t mcp-pncp-licitacoes .
+docker run -i --rm mcp-pncp-licitacoes
+```
+
 ## Bom saber
 
 - **A API do PNCP é lenta.** Cada busca pode levar de 10 a 40 segundos. O servidor espera até 90 s, tenta de novo uma vez se o portal der erro e guarda as respostas por 10 minutos.
