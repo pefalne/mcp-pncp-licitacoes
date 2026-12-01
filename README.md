@@ -2,6 +2,10 @@
 
 Servidor [MCP](https://modelcontextprotocol.io) que deixa um agente de IA (Claude, Cursor, VS Code e outros) consultar **licitações públicas** no [PNCP](https://pncp.gov.br), o Portal Nacional de Contratações Públicas.
 
+[![Testes](https://img.shields.io/github/actions/workflow/status/pefalne/mcp-pncp-licitacoes/test.yml?branch=main&label=testes)](https://github.com/pefalne/mcp-pncp-licitacoes/actions) [![Versão](https://img.shields.io/github/v/release/pefalne/mcp-pncp-licitacoes?label=vers%C3%A3o&color=FFD60A)](https://github.com/pefalne/mcp-pncp-licitacoes/releases) ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-0-brightgreen) [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](LICENSE)
+
+![Agente consultando pregões abertos em Caruaru no PNCP](docs/exemplo.png)
+
 Pergunte em português e o agente busca no portal do governo:
 
 > "Tem pregão aberto em Caruaru para equipamentos de informática?"
