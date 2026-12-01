@@ -40,6 +40,8 @@ test('datas, número de controle, modalidade e UF', () => {
   assert.equal(linkEdital({ cnpj: '92854876000113', ano: 2026, sequencial: 93 }), 'https://pncp.gov.br/app/editais/92854876000113/2026/93');
   assert.equal(validarModalidade('6'), 6);
   assert.throws(() => validarModalidade(99), /Modalidade inválida/);
+  assert.equal(validarModalidade(20), 20); // tabela oficial vai até 20
+  assert.throws(() => validarModalidade(0));
   assert.equal(validarUf('pe'), 'PE');
   assert.equal(validarUf(''), undefined);
   assert.throws(() => validarUf('XX'));

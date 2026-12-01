@@ -5,7 +5,8 @@ export const BASE_CONSULTA = 'https://pncp.gov.br/api/consulta/v1';
 export const BASE_PNCP = 'https://pncp.gov.br/api/pncp/v1';
 const USER_AGENT = 'mcp-pncp-licitacoes (+https://github.com/pefalne/mcp-pncp-licitacoes)';
 
-// Códigos de modalidade de contratação usados pelo PNCP (Lei 14.133/2021).
+// Códigos de modalidade de contratação do PNCP, iguais à tabela oficial
+// https://pncp.gov.br/api/pncp/v1/modalidades (conferida em 01/12/2026).
 export const MODALIDADES = {
   1: 'Leilão - Eletrônico',
   2: 'Diálogo Competitivo',
@@ -14,12 +15,19 @@ export const MODALIDADES = {
   5: 'Concorrência - Presencial',
   6: 'Pregão - Eletrônico',
   7: 'Pregão - Presencial',
-  8: 'Dispensa de Licitação',
+  8: 'Dispensa',
   9: 'Inexigibilidade',
   10: 'Manifestação de Interesse',
   11: 'Pré-qualificação',
   12: 'Credenciamento',
   13: 'Leilão - Presencial',
+  14: 'Inaplicabilidade da Licitação',
+  15: 'Chamada pública',
+  16: 'Concorrência - Eletrônica Internacional',
+  17: 'Concorrência - Presencial Internacional',
+  18: 'Pregão - Eletrônico Internacional',
+  19: 'Pregão - Presencial Internacional',
+  20: 'Diálogo Competitivo Internacional',
 };
 
 export const UFS = ['AC', 'AL', 'AM', 'AP', 'BA', 'CE', 'DF', 'ES', 'GO', 'MA', 'MG', 'MS', 'MT', 'PA', 'PB', 'PE',
